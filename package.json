@@ -1,20 +1,16 @@
 {
   "name": "mcp-servers",
   "version": "1.0.0",
-  "description": "Repository for mcp-servers",
-  "main": "index.js",
+  "description": "A collection of Minecraft server configurations and scripts.",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/mark-idiong/mcp-servers.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/mark-idiong/mcp-servers/issues"
-  },
-  "homepage": "https://github.com/mark-idiong/mcp-servers#readme"
+    "setup": "npm install && node server.js",
+    "start": "node server.js"
+    },
+    "keywords": [],
+    "author": "mark-idiong",
+    "license": "ISC",
+    "dependencies": {
+      "express": "^4.18.2"
+    }
 }
